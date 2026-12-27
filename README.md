@@ -31,15 +31,13 @@ AssignmentZ is an educational assignment management solution developed by **AlaA
 
 ## Downloads
 
-The first public release, **version 0.3.3**, is currently being prepared.
-
-Official installers and Android APK files will be available through the [Releases](https://github.com/Alaa-M-Saleh/AssignmentZ-Releases/releases) section of this repository.
+Get [AssignmentZ 0.3.3 and SHA256SUMS.txt](https://github.com/Alaa-M-Saleh/AssignmentZ-Releases/releases/tag/v0.3.3). Follow the [installation and upgrade guide](INSTALL.md).
 
 ## Installation
 
 Windows installers are currently distributed without a trusted code-signing certificate. Windows may display a security warning during installation.
 
-Android release APKs are digitally signed using the official AssignmentZ application signing key.
+Back up Android files outside the app. Install a newer signed APK over the existing copy only if the signer matches. Stop if Android requests removal. Uninstalling can erase unfinished work.
 
 Always download AssignmentZ from official distribution channels and verify the published SHA-256 checksums.
 
@@ -47,7 +45,7 @@ Back up important assignments and local data before replacing an existing instal
 
 ## Licensing
 
-AssignmentZ Teacher requires an eligible trial or active subscription for licensed features.
+Teacher offers one 14-day trial per eligible account from first successful device registration after email verification. Connect at every trial launch. [Review plans and policies](https://assignmentz.alaasas.com/#plans) and accept the quote and policies in writing before paying. Contact support for individual or institutional orders.
 
 AssignmentZ Student is free to use and does not require a subscription.
 
@@ -63,9 +61,7 @@ For technical assistance, subscription inquiries, institutional licensing, or ge
 ## Official distribution channels
 
 - [GitHub Releases](https://github.com/Alaa-M-Saleh/AssignmentZ-Releases/releases)
-- Official website: assignmentz.alaasas.com — coming soon.
-
-Google Play and Microsoft Store availability will be announced separately.
+- Official website: [AssignmentZ](https://assignmentz.alaasas.com/).
 
 ---
 
@@ -89,20 +85,20 @@ AssignmentZ هو برنامج لإدارة الواجبات والتقييمات
 
 ## التحميل
 
-يجري حالياً تجهيز الإصدار العام الأول **0.3.3**.
+نزّل [الإصدار 0.3.3 وملف SHA256SUMS.txt](https://github.com/Alaa-M-Saleh/AssignmentZ-Releases/releases/tag/v0.3.3) واتبع [دليل التثبيت والتحديث](INSTALL.md). تحقّق من بصمة الملف قبل التثبيت. ملفّا التثبيت على ويندوز غير موقّعَين وقد يظهر تحذير من ناشر غير معروف.
 
-ستتوفر ملفات التثبيت الرسمية عبر [صفحة الإصدارات](https://github.com/Alaa-M-Saleh/AssignmentZ-Releases/releases).
+على أندرويد انسخ ملفاتك احتياطيًا خارج التطبيق وثبّت ملف APK أحدث فوق النسخة الحالية بالتوقيع نفسه. توقّف إذا طُلبت الإزالة، فقد تفقد عملك غير المكتمل.
 
-قد يعرض نظام Windows تحذيراً أمنياً لأن ملفات التثبيت غير موقعة بشهادة توقيع موثوقة حالياً. ملفات Android الرسمية موقعة رقمياً.
+## الترخيص
 
-يرجى تحميل التطبيقات من المصادر الرسمية فقط والاحتفاظ بنسخة احتياطية من البيانات المهمة قبل استبدال أي إصدار مثبت.
+تبدأ تجربة المعلّم لمرة واحدة لمدة 14 يومًا للحسابات المؤهلة عند أول تسجيل ناجح للجهاز بعد تأكيد البريد الإلكتروني. اتصل بالإنترنت عند كل تشغيل خلال التجربة. [راجع الباقات والسياسات](https://assignmentz.alaasas.com/ar/#plans) ووافق كتابةً على العرض والسياسات قبل الدفع. تواصل مع الدعم للطلبات الفردية والمؤسسية.
 
 ## الدعم والتواصل
 
 - البريد الإلكتروني: support@assignmentz.alaasas.com
 - واتساب: [+970 59 440 1809](https://wa.me/970594401809)
 
-الموقع الرسمي: assignmentz.alaasas.com — قريباً.
+الموقع الرسمي: [AssignmentZ](https://assignmentz.alaasas.com/ar/).
 
 ---
 
